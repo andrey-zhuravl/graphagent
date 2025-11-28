@@ -1,0 +1,20 @@
+[llm]
+endpoint = "http://localhost:8000/v1"  # vLLM OpenAI-compatible API
+model = "Qwen3-4B-Instruct-2507"
+max_tokens = 30000
+batch_size = 16
+
+[memory]
+neo4j_uri = "neo4j://localhost:7687"  # URI для Neo4j
+neo4j_user = "neo4j"
+neo4j_password = "12345678"  # Замените на реальный
+database = "graphiti"  # Имя базы
+
+[tools]
+fs_root = "D:/garden/tmp"  # Ограниченная директория для FS
+git_repo = "D:/garden/lab/graphagent"  # Путь к Git-репозиторию
+python_env = "python3"  # Команда для запуска Python
+
+[mcp]
+sandbox_mode = true  # Включить sandbox для инструментов
+max_exec_time = 60  # Максимальное время выполнения (секунды)
